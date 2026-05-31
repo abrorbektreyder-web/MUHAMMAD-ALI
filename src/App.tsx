@@ -411,8 +411,8 @@ function App() {
             <a href="#calculator" className="btn-primary">
               <Calculator size={20} /> Buyurtma Hisoblash
             </a>
-            <a href="#products" className="btn-secondary">
-              Mahsulotlarimiz <ChevronRight size={18} />
+            <a href="https://t.me/sherzodbek_shirinliklari" target="_blank" rel="noreferrer" className="btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', borderColor: '#0088cc', color: '#0088cc' }}>
+              <Send size={18} style={{ transform: 'rotate(-30deg)' }} /> Telegram orqali aloqa
             </a>
           </div>
         </div>
@@ -1022,11 +1022,26 @@ function App() {
                 </div>
               </div>
 
-              <div style={{ display: 'flex', gap: '14px', marginBottom: '30px' }}>
+              <div style={{ display: 'flex', gap: '14px', marginBottom: '20px' }}>
                 <Clock size={22} className="text-gold" style={{ flexShrink: 0 }} />
                 <div>
                   <h5 style={{ fontSize: '15px', color: 'var(--text-heading)', fontWeight: 600 }}>Ish vaqtimiz:</h5>
                   <p style={{ fontSize: '14px' }}>Har kuni 08:00 dan 18:00 gacha</p>
+                </div>
+              </div>
+
+              <div style={{ display: 'flex', gap: '14px', marginBottom: '30px' }}>
+                <Send size={22} className="text-gold" style={{ flexShrink: 0, transform: 'rotate(-30deg)' }} />
+                <div>
+                  <h5 style={{ fontSize: '15px', color: 'var(--text-heading)', fontWeight: 600 }}>Telegram orqali bog'lanish:</h5>
+                  <a 
+                    href="https://t.me/sherzodbek_shirinliklari" 
+                    target="_blank" 
+                    rel="noreferrer" 
+                    style={{ fontSize: '16px', fontWeight: 700, color: '#0088cc', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                  >
+                    @sherzodbek_shirinliklari
+                  </a>
                 </div>
               </div>
 

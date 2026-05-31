@@ -1140,3 +1140,91 @@ p {
   border-color: var(--caramel-gold);
   transform: translateY(-2px);
 }
+
+/* --- RESPONSIVENESS AND MOBILE MENU OVERLAYS --- */
+.mobile-menu-toggle {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-toggle {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: var(--text-heading);
+    transition: background-color 0.3s ease;
+  }
+  .mobile-menu-toggle:hover {
+    background-color: rgba(212, 163, 115, 0.12);
+    color: var(--caramel-gold);
+  }
+  .navbar .btn-primary {
+    display: none !important; /* Hide CTA in header on mobile to avoid cramming */
+  }
+  .nav-links {
+    display: none !important; /* Force hide original links */
+  }
+}
+
+.mobile-nav-overlay {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 16px;
+  z-index: 998;
+  transform: translateY(-110%);
+  opacity: 0;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s ease;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.mobile-nav-overlay.active {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobile-nav-link {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(212, 163, 115, 0.03);
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.mobile-nav-link:hover {
+  background: rgba(212, 163, 115, 0.08);
+  color: var(--caramel-gold);
+  border-color: var(--caramel-gold);
+}
+
+/* Make products-grid wrap beautifully on small devices */
+.products-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+}
+
+/* Make calculator form elements stacked vertically on small screens */
+@media (max-width: 580px) {
+  .card-selectors {
+    grid-template-columns: 1fr !important;
+  }
+  .hero-content {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .decor-sweet-1, .decor-sweet-2, .decor-sweet-3, .decor-sweet-4 {
+    display: none !important; /* Hide heavy floating backgrounds on mobile to avoid overlap */
+  }
+}

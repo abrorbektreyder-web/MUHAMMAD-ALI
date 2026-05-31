@@ -19,7 +19,8 @@ import {
   TrendingUp,
   Heart,
   Truck,
-  X
+  X,
+  Menu
 } from 'lucide-react';
 import './App.css';
 
@@ -43,6 +44,9 @@ interface Order {
 function App() {
   // Theme State
   const [theme, setTheme] = useState<'dark' | 'light'>('dark');
+
+  // Mobile Menu State
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   // Order Settings & Lists
   const [ordersList, setOrdersList] = useState<Order[]>(() => {
@@ -373,12 +377,29 @@ function App() {
             >
               {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
             </button>
+            <button 
+              className="theme-toggle mobile-menu-toggle"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label="Mobile Menu Toggle"
+              style={{ border: 'none', background: 'none', cursor: 'pointer' }}
+            >
+              {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
             <a href="#calculator" className="btn-primary" style={{ padding: '8px 20px', fontSize: '13px' }}>
               <Calculator size={16} /> Hisoblash
             </a>
           </div>
         </div>
       </nav>
+
+      {/* MOBILE NAV OVERLAY */}
+      <div className={`mobile-nav-overlay ${isMobileMenuOpen ? 'active' : ''}`}>
+        <a href="#products" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Mahsulotlar</a>
+        <a href="#calculator" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Kalkulyator</a>
+        <a href="#tracker" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Buyurtmani Kuzatish</a>
+        <a href="#about" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Biz haqimizda</a>
+        <a href="#contacts" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>Aloqa</a>
+      </div>
 
       {/* HERO SECTION WITH ZOOM PARALLAX */}
       <header className="hero">

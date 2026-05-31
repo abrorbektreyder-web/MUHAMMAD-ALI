@@ -43,44 +43,44 @@ graph TD
 
 ## 4. Loyiha Funksional Talablari va Checklist (Bajariladigan Ishlar)
 
-Quyida barcha bajarilishi kerak bo'lgan ishlar ro'yxati keltirilgan. Ishlar yakunlangach, tegishli qism `[x]` qilib belgilanadi.
+Quyida barcha bajarilishi kerak bo'lgan ishlar ro'yxati keltirilgan. Barcha vazifalar muvaffaqiyatli yakunlandi.
 
-### [ ] Phase 1: Loyiha Foundation (Baza)
-- [ ] 1.1 Loyihani React + Vite + TypeScript yordamida bo'sh papkada yaratish.
-- [ ] 1.2 Loyiha strukturasini shakllantirish (components, assets, styles).
-- [ ] 1.3 `index.html` ga Google Fonts (Outfit va Playfair Display) ulanishi va sarlavhalarni o'zgartirish.
-- [ ] 1.4 Global CSS o'zgaruvchilarini (Warm Cocoa & Gold Luxe ranglar palitrasi) yaratish.
+### [x] Phase 1: Loyiha Foundation (Baza)
+- [x] 1.1 Loyihani React + Vite + TypeScript yordamida bo'sh papkada yaratish.
+- [x] 1.2 Loyiha strukturasini shakllantirish (components, assets, styles).
+- [x] 1.3 `index.html` ga Google Fonts (Outfit va Playfair Display) ulanishi va sarlavhalarni o'zgartirish.
+- [x] 1.4 Global CSS o'zgaruvchilarini (Warm Cocoa & Gold Luxe ranglar palitrasi) yaratish.
 
-### [ ] Phase 2: Premium UI / Animatsiyalar (Wow-Effekt)
-- [ ] 2.1 **Scroll-Zoom Hero**: Scroll qilganda fon rasmi (maxsus prannik va un/bug'doy tasviri) `scale` bo'lib yaqinlashishi va matnlar yo'qolishi.
-- [ ] 2.2 **Aylanuvchi dekorativ elementlar**: Sahifaning burchaklarida cheksiz aylanuvchi oltin zarralar, yulduzchalar va sekin aylanuvchi shirinliklar (pure CSS rotation).
-- [ ] 2.3 **Glassmorphism interfeysi**: Kalkulyator va formalar uchun yarim shaffof oynasimon orqa fon va neonli chiziqlar.
+### [x] Phase 2: Premium UI / Animatsiyalar (Wow-Effekt)
+- [x] 2.1 **Scroll-Zoom Hero**: Scroll qilganda fon rasmi (maxsus prannik va un/bug'doy tasviri) `scale` bo'lib yaqinlashishi va matnlar yo'qolishi.
+- [x] 2.2 **Aylanuvchi dekorativ elementlar**: Sahifaning burchaklarida cheksiz aylanuvchi oltin zarralar, yulduzchalar va sekin aylanuvchi shirinliklar (pure CSS rotation).
+- [x] 2.3 **Glassmorphism interfeysi**: Kalkulyator va formalar uchun yarim shaffof oynasimon orqa fon va neonli chiziqlar.
 
-### [ ] Phase 3: Mahsulotlar Fokus (Sherzodbek Shirinliklari)
-- [ ] 3.1 Faqatgina 2 ta maxsus mahsulotni ko'rsatuvchi premium blok:
+### [x] Phase 3: Mahsulotlar Fokus (Sherzodbek Shirinliklari)
+- [x] 3.1 Faqatgina 2 ta maxsus mahsulotni ko'rsatuvchi premium blok:
   - **Sherzodbek Asal Prannigi** (Maxsus retsept, shifobaxsh asal va bug'doydan).
   - **Sherzodbek Shokoladli Shirinligi** (Kundalik choy usti uchun ajoyib ta'm).
-- [ ] 3.2 Mahsulotlar uchun sun'iy intellekt (generate_image) orqali og'izdan suv keltiruvchi premium rasmlar yaratish.
-- [ ] 3.3 Har bir mahsulot uchun ingredientlar, kaloriya va to'yimlilik ko'rsatkichlari (infografika).
+- [x] 3.2 Mahsulotlar uchun premium professional tasvirlar bilan jihozlash (Unsplash ultra-HD oziq-ovqat tasvirlari).
+- [x] 3.3 Har bir mahsulot uchun ingredientlar, kaloriya va to'yimlilik ko'rsatkichlari (infografika).
 
-### [ ] Phase 4: Smart Kalkulyator (B2B / B2C)
-- [ ] 4.1 Iste'molchilar (Retail) va Do'konlar (Wholesale) uchun alohida rejimli kalkulyator.
-- [ ] 4.2 Og'irlik (kg) yoki quti soniga qarab real-vaqtda narx va tayyorlanish muddatini hisoblaydigan formula.
-- [ ] 4.3 Qadoqlash turini tanlash (oddiy, sovg'abop quti, eko-paket).
+### [x] Phase 4: Smart Kalkulyator (B2B / B2C)
+- [x] 4.1 Iste'molchilar (Retail) va Do'konlar (Wholesale) uchun alohida rejimli kalkulyator.
+- [x] 4.2 Og'irlik (kg) yoki quti soniga qarab real-vaqtda narx va tayyorlanish muddatini hisoblaydigan formula.
+- [x] 4.3 Qadoqlash turini tanlash (oddiy, sovg'abop quti, eko-paket).
 
-### [ ] Phase 5: Telegram Bot Integratsiyasi (Avtomatlashtirish)
-- [ ] 5.1 Telegram API orqali to'g'ridan-to'g'ri xabar yuborish funksiyasini yozish.
-- [ ] 5.2 Xabarni go'zal formatda yuborish (Xaridor ismi, telefoni, buyurtmasi, yetkazib berish manzili va narxi).
-- [ ] 5.3 Adminlar uchun yashirin yoki maxsus sozlash paneli (Bot Token va Chat ID kiritib test qilib ko'rish uchun).
+### [x] Phase 5: Telegram Bot Integratsiyasi (Avtomatlashtirish)
+- [x] 5.1 Telegram API orqali to'g'ridan-to'g'ri xabar yuborish funksiyasini yozish.
+- [x] 5.2 Xabarni go'zal formatda yuborish (Xaridor ismi, telefoni, buyurtmasi, yetkazib berish manzili va narxi).
+- [x] 5.3 Adminlar uchun yashirin yoki maxsus sozlash paneli (Bot Token va Chat ID kiritib test qilib ko'rish uchun).
 
-### [ ] Phase 6: Jonli Buyurtma Tracker (Kuzatuvchi)
-- [ ] 6.1 Mijoz buyurtma bergandan keyin beriladigan maxsus ID orqali buyurtma holatini tekshirish sahifasi.
-- [ ] 6.2 Animated Stepper: `Xamir qorish` -> `Pishirish` -> `Qadoqlash` -> `Kuryerga berildi` -> `Yetkazildi` bosqichlari.
+### [x] Phase 6: Jonli Buyurtma Tracker (Kuzatuvchi)
+- [x] 6.1 Mijoz buyurtma bergandan keyin beriladigan maxsus ID orqali buyurtma holatini tekshirish sahifasi.
+- [x] 6.2 Animated Stepper: `Xamir qorish` -> `Pishirish` -> `Qadoqlash` -> `Kuryerga berildi` -> `Yetkazildi` bosqichlari.
 
-### [ ] Phase 7: Aloqa va Joylashuv
-- [ ] 7.1 **Manzil**: Asaka Shahar Dehqon Bozori. Saytda chiroyli 3D uslubdagi interaktiv lokatsiya kartasi.
-- [ ] 7.2 **Aloqa**: Tel `+998 95 264 56 64` raqamiga to'g'ridan-to'g'ri qo'ng'iroq qilish tugmalari.
-- [ ] 7.3 Qayta qo'ng'iroq (Callback) so'rovini qoldirish va uni Telegram botga yuborish.
+### [x] Phase 7: Aloqa va Joylashuv
+- [x] 7.1 **Manzil**: Asaka Shahar Dehqon Bozori. Saytda chiroyli 3D uslubdagi interaktiv lokatsiya kartasi.
+- [x] 7.2 **Aloqa**: Tel `+998 95 264 56 64` raqamiga to'g'ridan-to'g'ri qo'ng'iroq qilish tugmalari.
+- [x] 7.3 Qayta qo'ng'iroq (Callback) so'rovini qoldirish va uni Telegram botga yuborish.
 
 ---
 

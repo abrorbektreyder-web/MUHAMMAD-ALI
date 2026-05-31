@@ -1144,9 +1144,28 @@ function App() {
               <p style={{ fontSize: '14px', color: 'var(--text-muted)', marginBottom: '10px' }}>
                 Ulgurji xaridorlar va distribyutorlar uchun doimiy hamkorlik eshiklari ochiq.
               </p>
-              <p style={{ fontSize: '15px', fontWeight: 700, color: 'var(--caramel-gold)' }}>
+              <p style={{ fontSize: '15px', fontWeight: 700, color: 'var(--caramel-gold)', marginBottom: '16px' }}>
                 Tel: +998 95 264 56 64
               </p>
+              <a 
+                href="https://t.me/sherzodbek_shirinliklari" 
+                target="_blank" 
+                rel="noreferrer" 
+                className="btn-primary" 
+                style={{ 
+                  display: 'inline-flex', 
+                  alignItems: 'center', 
+                  gap: '8px', 
+                  padding: '10px 20px', 
+                  fontSize: '13px', 
+                  background: '#0088cc', 
+                  borderColor: '#0088cc',
+                  boxShadow: '0 4px 15px rgba(0, 136, 204, 0.3)',
+                  width: 'auto'
+                }}
+              >
+                <Send size={14} style={{ transform: 'rotate(-30deg)' }} /> Telegramda Yozish
+              </a>
             </div>
           </div>
 
